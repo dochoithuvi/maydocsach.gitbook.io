@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1",
   "brand": "Wiki-eReader",
-  "generated_at": "2026-10-28",
+  "generated_at": "2026-12-06",
   "engine_version": "2.6.0-schema-audit",
   "selection_policy": {
     "candidate_gate": "status=Wizard-ready and critical_fields_ok=true",
@@ -90,7 +90,20 @@
         "firmware_specific"
       ],
       "usb_c": false,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 1900000,
+        "max_vnd": 2250000,
+        "current_or_from_vnd": 1900000,
+        "condition": "used",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "id": "ppw4",
@@ -169,7 +182,20 @@
         "firmware_specific"
       ],
       "usb_c": false,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 2100000,
+        "max_vnd": 2450000,
+        "current_or_from_vnd": 2100000,
+        "condition": "used",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "id": "ppw5",
@@ -248,7 +274,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 3100000,
+        "max_vnd": 3900000,
+        "current_or_from_vnd": 3100000,
+        "condition": "used/new variants",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "id": "basic11",
@@ -327,7 +366,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 3400000,
+        "max_vnd": 3950000,
+        "current_or_from_vnd": 3400000,
+        "condition": "new/used variants",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "id": "basic10",
@@ -561,7 +613,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "usb_c": false,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 2090000,
+        "max_vnd": 2090000,
+        "current_or_from_vnd": 2090000,
+        "condition": "used/old stock",
+        "availability": "out_of_stock_primary",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "MND - danh sách sản phẩm; Clara HD hiện có giá niêm yết nhưng không còn hàng",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "medium",
+        "note": "MND hiển thị 2.090.000đ nhưng đánh dấu hết hàng; không xem đây là giá mua được ngay."
+      }
     },
     {
       "id": "kobo_clara_color",
@@ -638,7 +703,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 3790000,
+        "max_vnd": 4790000,
+        "current_or_from_vnd": 3790000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "MND; AKISHOP - Kobo Clara Colour",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "medium",
+        "note": "MND niêm yết từ 3.790.000đ nhưng đánh dấu hết hàng; AKISHOP để liên hệ. Giá khởi điểm chưa xác nhận còn hàng."
+      }
     },
     {
       "id": "kobo_clara_bw",
@@ -715,7 +793,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4790000,
+        "max_vnd": 4790000,
+        "current_or_from_vnd": 4790000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP - Kobo Clara BW 2024",
+        "source_url": "https://akishop.com.vn/may-doc-sach?brand=kobo",
+        "confidence": "high",
+        "note": "Giá niêm yết AKISHOP 4.790.000đ; MND có giá thấp hơn nhưng đang đánh dấu hết hàng."
+      }
     },
     {
       "id": "boox_go6",
@@ -794,7 +885,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4490000,
+        "max_vnd": 5490000,
+        "current_or_from_vnd": 4490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "MND; AKISHOP - BOOX Go 6 / Go 6 Gen II",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "high",
+        "note": "MND niêm yết Go 6 từ 4.490.000đ; AKISHOP niêm yết Go 6 Gen II 5.490.000đ."
+      }
     },
     {
       "id": "kindle_pw_12",
@@ -873,7 +977,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4250000,
+        "max_vnd": 6050000,
+        "current_or_from_vnd": 4250000,
+        "condition": "used/new variants",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "id": "kindle_colorsoft_se",
@@ -1189,7 +1306,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 3400000,
+        "max_vnd": 3950000,
+        "current_or_from_vnd": 3400000,
+        "condition": "new/used variants",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "id": "boox_palma2",
@@ -1268,7 +1398,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": true
+      "auto_rotation": true,
+      "price": {
+        "min_vnd": 5890000,
+        "max_vnd": 7055000,
+        "current_or_from_vnd": 5890000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "MND; Shopee - BOOX Palma 2",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "high",
+        "note": "MND niêm yết từ 5.890.000đ; Shopee listing khác khoảng 7.055.000đ."
+      }
     },
     {
       "id": "boox_go6_gen2",
@@ -1348,7 +1491,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 5490000,
+        "max_vnd": 5490000,
+        "current_or_from_vnd": 5490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP - BOOX Go 6 Gen II",
+        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "confidence": "high",
+        "note": "Giá niêm yết AKISHOP 5.490.000đ."
+      }
     },
     {
       "id": "boox_go7",
@@ -1427,7 +1583,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": true
+      "auto_rotation": true,
+      "price": {
+        "min_vnd": 7290000,
+        "max_vnd": 7590000,
+        "current_or_from_vnd": 7290000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "MND; Điện Máy Xanh - BOOX Go 7",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "high",
+        "note": "MND niêm yết từ 7.290.000đ; Điện Máy Xanh niêm yết 7.590.000đ."
+      }
     },
     {
       "id": "boox_go_color7_gen2",
@@ -1506,7 +1675,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": true
+      "auto_rotation": true,
+      "price": {
+        "min_vnd": 7190000,
+        "max_vnd": 8390000,
+        "current_or_from_vnd": 7190000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "MND; Điện Máy Xanh - BOOX Go Color 7 Gen 2",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "high",
+        "note": "MND niêm yết từ 7.190.000đ; Điện Máy Xanh niêm yết 8.390.000đ."
+      }
     },
     {
       "id": "boox_palma2_pro",
@@ -1825,7 +2007,20 @@
         "vn_price_refresh"
       ],
       "usb_c": false,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 2490000,
+        "max_vnd": 2490000,
+        "current_or_from_vnd": 2490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Xteink Vietnam - giá niêm yết chính thức",
+        "source_url": "https://www.xteink.vn/",
+        "confidence": "high",
+        "note": "Website Xteink Vietnam hiện niêm yết từ 2.490.000đ; thay cho mốc 2.180.000đ cũ. Không dùng giá sau voucher."
+      }
     },
     {
       "id": "kindle_scribe_2022",
@@ -1905,7 +2100,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 8400000,
+        "max_vnd": 10300000,
+        "current_or_from_vnd": 8400000,
+        "condition": "used",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "id": "kobo_libra_colour",
@@ -1982,7 +2190,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4490000,
+        "max_vnd": 7500000,
+        "current_or_from_vnd": 4490000,
+        "condition": "new/variant dependent",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "MND; AKISHOP - Kobo Libra Colour / Libra 2 Colour",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "medium",
+        "note": "MND niêm yết từ 4.490.000đ; AKISHOP hiển thị Libra 2 Colour 7.500.000đ. Cần xác nhận đúng thế hệ/biến thể."
+      }
     },
     {
       "id": "kobo_elipsa_2e",
@@ -2061,7 +2282,20 @@
         "vn_price_refresh"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
+        "condition": "unknown",
+        "availability": "unknown",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Chưa tìm thấy listing hiện hành đủ tin cậy",
+        "source_url": null,
+        "confidence": "low",
+        "note": "Giá cũ đã bỏ khỏi bộ lọc ngân sách vì chưa xác minh được listing hiện hành."
+      }
     },
     {
       "id": "boox_go10_gen2",
@@ -3074,7 +3308,20 @@
         "used_market"
       ],
       "os": "KindleOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4600000,
+        "max_vnd": 5500000,
+        "current_or_from_vnd": 4600000,
+        "condition": "used",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "ecosystem": "kindle",
@@ -3149,7 +3396,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "os": "KindleOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 12700000,
+        "max_vnd": 14700000,
+        "current_or_from_vnd": 12700000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Hải Kindle - bảng giá cửa hàng",
+        "source_url": "https://haikindle.vn/cua-hang/",
+        "confidence": "high",
+        "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
+      }
     },
     {
       "ecosystem": "kindle",
@@ -3453,7 +3713,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "os": "KoboOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 8490000,
+        "max_vnd": 8490000,
+        "current_or_from_vnd": 8490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP - Kobo Sage",
+        "source_url": "https://akishop.com.vn/may-doc-sach?brand=kobo",
+        "confidence": "high",
+        "note": "Giá niêm yết 8.490.000đ."
+      }
     },
     {
       "ecosystem": "android",
@@ -3608,7 +3881,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": null,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4490000,
+        "max_vnd": 4490000,
+        "current_or_from_vnd": 4490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -3687,7 +3973,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": null,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 3300000,
+        "max_vnd": 3300000,
+        "current_or_from_vnd": 3300000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -3766,7 +4065,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": 150,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4490000,
+        "max_vnd": 4490000,
+        "current_or_from_vnd": 4490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -3845,7 +4157,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": null,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 4390000,
+        "max_vnd": 4390000,
+        "current_or_from_vnd": 4390000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -3924,7 +4249,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": null,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 5490000,
+        "max_vnd": 5490000,
+        "current_or_from_vnd": 5490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -4003,7 +4341,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": 150,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 7390000,
+        "max_vnd": 7390000,
+        "current_or_from_vnd": 7390000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -4082,7 +4433,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": null,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 6690000,
+        "max_vnd": 6690000,
+        "current_or_from_vnd": 6690000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -4161,7 +4525,20 @@
       "usb_c": true,
       "ppi_bw": 300,
       "ppi_color": 150,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 8990000,
+        "max_vnd": 8990000,
+        "current_or_from_vnd": 8990000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "ecosystem": "android",
@@ -4240,7 +4617,20 @@
       "usb_c": true,
       "ppi_bw": 227,
       "ppi_color": null,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 8990000,
+        "max_vnd": 8990000,
+        "current_or_from_vnd": 8990000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Meebook Việt Nam - bảng giá sản phẩm",
+        "source_url": "https://www.meebook.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
+      }
     },
     {
       "id": "kindle_basic_2026",
@@ -4710,7 +5100,20 @@
         "price_verified_2026_12"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 2790000,
+        "max_vnd": 3348000,
+        "current_or_from_vnd": 2790000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP; Shopee MayDocSachTot",
+        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "confidence": "high",
+        "note": "AKISHOP niêm yết 2.790.000đ; Shopee MayDocSachTot hiển thị 3.348.000đ, chưa trừ voucher."
+      }
     },
     {
       "id": "metalio_eink4",
@@ -4790,7 +5193,20 @@
         "price_verified_2026_12"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 1990000,
+        "max_vnd": 2290000,
+        "current_or_from_vnd": 1990000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Tốt website; Shopee MayDocSachTot listing",
+        "source_url": "https://maydocsachtot.com/danh-muc/may-doc-sach/",
+        "confidence": "high",
+        "note": "Website Máy Đọc Sách Tốt niêm yết 1.990.000đ; Shopee shop niêm yết 2.290.000đ trước voucher."
+      }
     },
     {
       "id": "metalio_eink4_plus",
@@ -4870,7 +5286,20 @@
         "price_verified_2026_12"
       ],
       "usb_c": true,
-      "auto_rotation": true
+      "auto_rotation": true,
+      "price": {
+        "min_vnd": 2890000,
+        "max_vnd": 2890000,
+        "current_or_from_vnd": 2890000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Tốt website",
+        "source_url": "https://maydocsachtot.com/danh-muc/may-doc-sach/",
+        "confidence": "high",
+        "note": "Giá niêm yết từ 2.890.000đ."
+      }
     }
   ],
   "reference_models": [
