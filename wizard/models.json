@@ -4720,10 +4720,10 @@
       "release_year": 2026,
       "lifecycle": "Current",
       "screen_in": 3.97,
-      "ppi": 200,
+      "ppi": 235,
       "display_type": "E Ink Carta",
       "storage_gb": 16,
-      "weight_g": null,
+      "weight_g": 70,
       "os": "Metalio firmware / ESP32-S3",
       "android": false,
       "color": false,
@@ -4732,9 +4732,9 @@
       "palm_sized": true,
       "front_light": false,
       "warm_light": false,
-      "bluetooth_audio": false,
-      "speakers": false,
-      "microphone": false,
+      "bluetooth_audio": true,
+      "speakers": true,
+      "microphone": true,
       "microsd": true,
       "native_epub": true,
       "native_pdf": false,
@@ -4751,17 +4751,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 1946500,
+        "min_vnd": 2290000,
         "max_vnd": 2290000,
         "current_or_from_vnd": 2290000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-06",
         "status": "observed",
-        "source": "Shopee MayDocSachTot HCM/HN listings",
-        "source_url": "https://shopee.vn/M%C3%A1y-%C4%91%E1%BB%8Dc-s%C3%A1ch-Metalio-E-INK-4-C%E1%BB%A1-3.97-Kh%C3%B4ng-%C4%90%C3%A8n-n%E1%BB%81n-B%E1%BA%A3o-h%C3%A0nh-12-th%C3%A1ng-T%E1%BA%B7ng-kho-s%C3%A1ch-VIP-MDST-HN-i.1931733035.52570047231",
+        "source": "Shopee MayDocSachTot HN/HCM listings",
+        "source_url": "https://shopee.vn/M%C3%A1y-%C4%91%E1%BB%8Dc-s%C3%A1ch-Metalio-E-INK-4-C%E1%BB%A1-m%C3%A0n-3.97-Kh%C3%B4ng-%C4%90%C3%A8n-n%E1%BB%81n-B%E1%BA%A3o-h%C3%A0nh-12-th%C3%A1ng-T%E1%BA%B7ng-kho-s%C3%A1ch-VIP-MDST-HN-i.1931733035.52570047231",
         "confidence": "high",
-        "note": "Shopee niêm yết 2.290.000đ; trang Shopee có lúc hiển thị giá sau voucher 1.946.500đ. Dùng giá niêm yết trước voucher cho bộ lọc."
+        "note": "Giá niêm yết Shopee 2.290.000đ trước voucher; không dùng giá sau voucher 1.946.500đ cho bộ lọc ngân sách."
       },
       "fit": {
         "novel": 3,
@@ -4782,13 +4782,12 @@
         "https://maydocsachtot.com/danh-muc/may-doc-sach/may-doc-sach-metalio/",
         "https://shopee.vn/maydocsachtot_hn"
       ],
-      "editorial_notes": "Bản thường 3,97 inch dùng ESP32-S3 và màn SPI; listing bán lẻ nêu không có đèn nền. Không nhầm firmware với bản Plus ESP32-S31.",
+      "editorial_notes": "Bản thường 3,97 inch, 800 × 480, khoảng 235 PPI, dùng ESP32-S3 và màn SPI; không có đèn nền. Board có micro, loa, Wi-Fi, microSD và USB. Không nhầm firmware với bản Plus ESP32-S31.",
       "brand_name": "Wiki-eReader",
-      "ppi_bw": 200,
+      "ppi_bw": 235,
       "ppi_color": null,
       "quality_flags": [
-        "price_verified_2026_12",
-        "verify_exact_ppi"
+        "price_verified_2026_12"
       ],
       "usb_c": true,
       "auto_rotation": false
