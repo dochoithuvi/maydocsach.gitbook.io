@@ -1069,7 +1069,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 11500000,
+        "max_vnd": 11990000,
+        "current_or_from_vnd": 11500000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Việt; AKISHOP - Kindle Colorsoft Signature 2026 32GB",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/",
+        "confidence": "high",
+        "note": "Máy Đọc Sách Việt niêm yết 11.500.000đ; AKISHOP niêm yết 11.990.000đ."
+      }
     },
     {
       "id": "kindle_colorsoft_16",
@@ -1148,7 +1161,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 8390000,
+        "max_vnd": 9190000,
+        "current_or_from_vnd": 8390000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Việt; AKISHOP - Kindle Colorsoft 16GB đời trước",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/",
+        "confidence": "high",
+        "note": "Máy Đọc Sách Việt niêm yết 8.390.000đ; AKISHOP niêm yết 9.190.000đ."
+      }
     },
     {
       "id": "kindle_pw_se_12",
@@ -1227,7 +1253,20 @@
         "firmware_specific"
       ],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 6590000,
+        "max_vnd": 6590000,
+        "current_or_from_vnd": 6590000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Việt - Kindle Paperwhite 6 Signature 32GB",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/",
+        "confidence": "high",
+        "note": "Giá niêm yết 6.590.000đ."
+      }
     },
     {
       "id": "kindle_2024",
@@ -1768,7 +1807,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": true
+      "auto_rotation": true,
+      "price": {
+        "min_vnd": 10790000,
+        "max_vnd": 10790000,
+        "current_or_from_vnd": 10790000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP; Máy Đọc Sách Việt - BOOX Palma 2 Pro",
+        "source_url": "https://akishop.com.vn/may-doc-sach?brand=boox",
+        "confidence": "high",
+        "note": "Giá niêm yết 10.790.000đ."
+      }
     },
     {
       "id": "xteink_x3",
@@ -2375,7 +2427,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": true
+      "auto_rotation": true,
+      "price": {
+        "min_vnd": 12390000,
+        "max_vnd": 12390000,
+        "current_or_from_vnd": 12390000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP; Máy Đọc Sách Việt - BOOX Go 10.3 Gen II",
+        "source_url": "https://akishop.com.vn/may-doc-sach?brand=boox",
+        "confidence": "high",
+        "note": "Giá niêm yết 12.390.000đ."
+      }
     },
     {
       "id": "boox_note_air5_c",
@@ -2455,7 +2520,20 @@
         "wiki_link_pending"
       ],
       "usb_c": true,
-      "auto_rotation": true
+      "auto_rotation": true,
+      "price": {
+        "min_vnd": 14590000,
+        "max_vnd": 14590000,
+        "current_or_from_vnd": 14590000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP; Máy Đọc Sách Việt - BOOX Note Air 5 C",
+        "source_url": "https://akishop.com.vn/may-doc-sach?brand=boox",
+        "confidence": "high",
+        "note": "Giá niêm yết 14.590.000đ."
+      }
     },
     {
       "id": "ireader_color7",
@@ -3484,7 +3562,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "os": "KindleOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 17490000,
+        "max_vnd": 17490000,
+        "current_or_from_vnd": 17490000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Kindle Scribe Vietnam - Scribe 3 có đèn",
+        "source_url": "https://www.kindlescribe.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết 17.490.000đ."
+      }
     },
     {
       "ecosystem": "kindle",
@@ -3562,7 +3653,20 @@
         "no_front_light"
       ],
       "os": "KindleOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 14990000,
+        "max_vnd": 14990000,
+        "current_or_from_vnd": 14990000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Kindle Scribe Vietnam - Scribe 3 không đèn",
+        "source_url": "https://www.kindlescribe.vn/san-pham/",
+        "confidence": "high",
+        "note": "Giá niêm yết 14.990.000đ."
+      }
     },
     {
       "ecosystem": "kindle",
@@ -3637,7 +3741,20 @@
       "ppi_color": 150,
       "quality_flags": [],
       "os": "KindleOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 21990000,
+        "max_vnd": 23990000,
+        "current_or_from_vnd": 21990000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Kindle Scribe Vietnam; AKISHOP - Scribe Colorsoft",
+        "source_url": "https://www.kindlescribe.vn/san-pham/",
+        "confidence": "high",
+        "note": "Kindle Scribe Vietnam niêm yết 21.990.000đ; AKISHOP hiển thị bản 32/64GB từ 22.590.000–23.990.000đ."
+      }
     },
     {
       "ecosystem": "kobo",
@@ -3802,7 +3919,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "auto_rotation": true,
-      "os": "Android 15"
+      "os": "Android 15",
+      "price": {
+        "min_vnd": 13390000,
+        "max_vnd": 13390000,
+        "current_or_from_vnd": 13390000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "AKISHOP; Máy Đọc Sách Việt - BOOX Go 10.3 Gen II Lumi",
+        "source_url": "https://akishop.com.vn/may-doc-sach?brand=boox",
+        "confidence": "high",
+        "note": "Giá niêm yết 13.390.000đ."
+      }
     },
     {
       "ecosystem": "android",
@@ -4708,7 +4838,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 5500000,
+        "max_vnd": 5990000,
+        "current_or_from_vnd": 5500000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Việt; AKISHOP - Kindle 2026 16GB",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/",
+        "confidence": "high",
+        "note": "Máy Đọc Sách Việt niêm yết 5.500.000đ; AKISHOP 5.690.000–5.990.000đ tùy bản."
+      }
     },
     {
       "id": "kindle_basic_2026_se",
@@ -4786,7 +4929,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 6600000,
+        "max_vnd": 6990000,
+        "current_or_from_vnd": 6600000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Việt; AKISHOP - Kindle 2026 32GB / SE",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/",
+        "confidence": "high",
+        "note": "Máy Đọc Sách Việt niêm yết bản 32GB 6.600.000đ; AKISHOP niêm yết 32GB 6.990.000đ."
+      }
     },
     {
       "id": "kindle_colorsoft_2026",
@@ -4864,7 +5020,20 @@
       "ppi_color": 150,
       "quality_flags": [],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 10800000,
+        "max_vnd": 10990000,
+        "current_or_from_vnd": 10800000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Việt; AKISHOP - Kindle Colorsoft 2026 16GB",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/",
+        "confidence": "high",
+        "note": "Máy Đọc Sách Việt niêm yết 10.800.000đ; AKISHOP niêm yết 10.990.000đ."
+      }
     },
     {
       "id": "kindle_kids_2026",
@@ -5020,7 +5189,20 @@
       "ppi_color": null,
       "quality_flags": [],
       "usb_c": true,
-      "auto_rotation": false
+      "auto_rotation": false,
+      "price": {
+        "min_vnd": 7500000,
+        "max_vnd": 7990000,
+        "current_or_from_vnd": 7500000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-06",
+        "status": "observed",
+        "source": "Máy Đọc Sách Việt; AKISHOP - Kindle Paperwhite 2026",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/",
+        "confidence": "high",
+        "note": "Máy Đọc Sách Việt niêm yết 7.500.000đ; AKISHOP 7.990.000đ cho bản 16GB."
+      }
     },
     {
       "id": "boox_picco",
