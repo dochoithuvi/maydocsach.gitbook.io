@@ -652,11 +652,10 @@ function priceBlock(m){
   h += '<li>⚙️ ' + escapeHtml(sp.os) + '</li>';
   h += '</div>';
 
-  if (p.condition || p.availability || p.lastChecked) {
+  if (p.condition || p.availability) {
     const meta = [];
     if (p.condition) meta.push(p.condition);
     if (p.availability) meta.push(p.availability);
-    if (p.lastChecked) meta.push('Kiểm tra ' + p.lastChecked);
     h += '<div class="muted" style="font-size:10px;margin-bottom:7px">' + escapeHtml(meta.join(' · ')) + '</div>';
   }
 
@@ -838,6 +837,9 @@ function modelImage(m){
     meebook_m8:"https://cf.shopee.co.th/file/th-11134207-7rash-m2c15ibu57z8d9",
     meebook_m8c:"https://manuals.plus/ae/1005008162919811/images/S8d42f734c0244fb2b6d25269e4f4c2e2n.png",
     meebook_m103:"https://wayoza.com/_next/image?q=75&url=https%3A%2F%2Fdown-th.img.susercontent.com%2Ffile%2Fth-11134207-7r992-lw1ehionw0q8ea&w=1080",
+    boox_picco:'https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Boox-Picco-e-reader-b.jpg',
+    metalio_eink4:'https://cdn.static.spotpear.com/uploads/picture/product/esp32/ESP32-S3-ePaper-3.97/ESP32-S3-ePaper-3.97-details-07-EN.jpg',
+    metalio_eink4_plus:'https://media.karousell.com/media/photos/products/2026/9/21/metalio_eink4_plus_47diy_ai__1790011355_20c5343f_progressive.jpg'
   };
   const src=m.image_url || images[m.id];
   if(!src) return '';
