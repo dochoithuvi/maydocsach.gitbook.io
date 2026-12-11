@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1",
   "brand": "Wiki-eReader",
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-12",
   "engine_version": "2.6.0-schema-audit",
   "selection_policy": {
     "candidate_gate": "status=Wizard-ready and critical_fields_ok=true",
@@ -52,17 +52,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 1350000,
-        "max_vnd": 2090000,
-        "current_or_from_vnd": 1450000,
+        "min_vnd": 750000,
+        "max_vnd": 750000,
+        "current_or_from_vnd": 750000,
         "condition": "used",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Hà Nội / Shopee snapshot",
-        "source_url": "https://kindlehanoi.vn/san-pham/used-may-doc-sach-kindle-paperwhite-gen-3-7th-ppw3/",
-        "confidence": "high",
-        "note": "Kindle Hà Nội hiện có các mức khoảng 1,59–2,09 triệu; chương trình/biến thể khác có thể từ khoảng 1,35 triệu."
+        "source": "Chợ Tốt - tin Kindle Paperwhite 3",
+        "source_url": "https://www.chotot.com/tags/mua-ban-may-tinh-bang/may-doc-sach",
+        "confidence": "medium",
+        "note": "Tin đăng mới ghi 750.000đ; giá máy cũ phụ thuộc tình trạng và phụ kiện."
       },
       "fit": {
         "novel": 5,
@@ -77,7 +77,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://comparisontabl.es/kindle-e-readers/",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83"
@@ -144,17 +144,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 1290000,
-        "max_vnd": 2490000,
-        "current_or_from_vnd": 1490000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "listed",
-        "last_checked": "2026-09-25",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND / Shopee snapshot (Metric)",
-        "source_url": "https://mnd.vn/huong-dan-chon-may",
-        "confidence": "high",
-        "note": "MND guide lists 1.49m; Metric shows MND variant range 1.29m–2.49m."
+        "source": "Chưa tìm thấy listing riêng còn hàng cho Kindle Paperwhite 4",
+        "source_url": "https://www.chotot.com/tags/mua-ban-may-tinh-bang/may-doc-sach",
+        "confidence": "low",
+        "note": "Chợ Tốt có tin cho nhiều đời Kindle nhưng chưa xác minh được listing PPW4 đang còn bán; không lấy giá model khác thay thế."
       },
       "fit": {
         "novel": 5,
@@ -169,7 +169,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://press.aboutamazon.com/2018/10/meet-the-all-new-kindle-paperwhite-thinner-lighter-2x-the-storage-and-waterproof-for-just-129",
       "source_secondary": [
         "https://comparisontabl.es/kindle-e-readers/"
@@ -236,17 +236,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 1990000,
-        "max_vnd": 3990000,
-        "current_or_from_vnd": 2300000,
-        "condition": "mixed used/new variants",
+        "min_vnd": 2590000,
+        "max_vnd": 2590000,
+        "current_or_from_vnd": 2590000,
+        "condition": "used/new variants",
         "availability": "listed",
-        "last_checked": "2026-09-25",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND / Shopee snapshot (Metric)",
-        "source_url": "https://mnd.vn/huong-dan-chon-may",
-        "confidence": "high",
-        "note": "MND guide lists 2.69m; Metric MND Shopee listing currently shows 2.3m with 1.99m–3.99m variants."
+        "source": "Shopee - listing Kindle Paperwhite 5",
+        "source_url": "https://shopee.vn/list/boox",
+        "confidence": "medium",
+        "note": "Listing Shopee hiển thị từ 2.590.000đ (giá gạch 3.100.000đ); cần chọn đúng phân loại và tình trạng."
       },
       "fit": {
         "novel": 5,
@@ -261,7 +261,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://press.aboutamazon.com/2021/9/amazon-unveils-the-next-generation-kindle-paperwhite-and-new-kindle-paperwhite-signature-edition",
       "source_secondary": [
         "https://comparisontabl.es/kindle-e-readers/"
@@ -328,17 +328,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 2090000,
-        "max_vnd": 3850000,
-        "current_or_from_vnd": 2690000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new/used",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Shopee / Dinhtoan snapshot",
         "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Giá tham khảo tại thời điểm kiểm tra; có thể thay đổi theo tình trạng, dung lượng và người bán."
+        "confidence": "low",
+        "note": "Chưa tìm được nguồn giá hiện hành đủ tin cậy cho đúng model và biến thể vào 12/12/2026; giá được để trống để tránh gợi ý sai ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -353,7 +353,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://comparisontabl.es/kindle-e-readers/",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83"
@@ -420,17 +420,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 1590000,
-        "max_vnd": 1690000,
-        "current_or_from_vnd": 1590000,
-        "condition": "refurbished",
+        "min_vnd": 1500000,
+        "max_vnd": 1500000,
+        "current_or_from_vnd": 1500000,
+        "condition": "used",
         "availability": "listed",
-        "last_checked": "2026-10-01",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Hà Nội",
-        "source_url": "https://kindlehanoi.vn/san-pham/refurbished-may-doc-sach-kindle-basic-2019-10th-all-new-kindle-2019/",
-        "confidence": "high",
-        "note": "Giá tham khảo 1,59–1,69 triệu cho bản refurbished; có biến thể 4GB/8GB."
+        "source": "Chợ Tốt - tin Kindle Basic 10 8GB",
+        "source_url": "https://www.chotot.com/tags/mua-ban-may-tinh-bang/may-doc-sach",
+        "confidence": "medium",
+        "note": "Một tin đăng mới ghi 1.500.000đ; đây là giá rao máy cũ, không phải giá máy mới."
       },
       "fit": {
         "novel": 5,
@@ -445,7 +445,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-10-01",
+      "last_verified": "2026-12-12",
       "source_primary": "https://digprjsurvey.amazon.com/csad/help/node/GMP9ALGUF96MMD8A",
       "source_secondary": [
         "https://kindlehanoi.vn/san-pham/refurbished-may-doc-sach-kindle-basic-2019-10th-all-new-kindle-2019/"
@@ -500,17 +500,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 1150000,
-        "max_vnd": 1400000,
-        "current_or_from_vnd": 1200000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Chợ Tốt snapshot",
         "source_url": "https://www.chotot.com/mua-ban-may-tinh-bang-amazon-kindle-voyage-sdtd18tl221",
-        "confidence": "medium",
-        "note": "Giá tham khảo tại thời điểm kiểm tra; có thể thay đổi theo tình trạng, dung lượng và người bán."
+        "confidence": "low",
+        "note": "Chưa tìm được nguồn giá hiện hành đủ tin cậy cho đúng model và biến thể vào 12/12/2026; giá được để trống để tránh gợi ý sai ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -525,7 +525,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://comparisontabl.es/kindle-e-readers/",
       "source_secondary": [],
       "editorial_notes": "",
@@ -577,17 +577,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 3289000,
-        "max_vnd": 3289000,
-        "current_or_from_vnd": 3289000,
-        "condition": "used/new",
+        "min_vnd": 3200000,
+        "max_vnd": 3200000,
+        "current_or_from_vnd": 3200000,
+        "condition": "used/new variants",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Websosanh / Akishop snapshot",
-        "source_url": "https://websosanh.vn/",
+        "source": "Siêu Thị Điện Máy Xanh - Kobo Clara HD",
+        "source_url": "https://sieuthidienmayxanh.vn/san-pham/may-doc-sach-kobo-clara-hd-29154",
         "confidence": "medium",
-        "note": "Giá tham khảo tại thời điểm kiểm tra; có thể thay đổi theo tình trạng, dung lượng và người bán."
+        "note": "Giá tham khảo 3.200.000đ; trang có phân loại máy New, Used và Used xước hơn."
       },
       "fit": {
         "novel": 5,
@@ -602,7 +602,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://help.kobo.com/hc/en-us/articles/360019127133-Supported-eReader-models",
       "source_secondary": [
         "https://comparisontabl.es/kobo-e-readers/"
@@ -667,17 +667,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 3790000,
-        "max_vnd": null,
-        "current_or_from_vnd": 3790000,
-        "condition": "new/varies by seller",
+        "min_vnd": 5390000,
+        "max_vnd": 5890000,
+        "current_or_from_vnd": 5890000,
+        "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-25",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND; HLAstore combined page",
-        "source_url": "https://mnd.vn/san-pham",
-        "confidence": "high",
-        "note": "MND lists Clara Colour from 3.79m; HLA combined Clara BW/Colour page is 4.79m–5.39m."
+        "source": "Shopee HLAstore - Kobo Clara BW/Colour listing",
+        "source_url": "https://shopee.vn/M%C3%A1y-%C4%91%E1%BB%8Dc-s%C3%A1ch-Kobo-Clara-%28BW-Colour%29-6inch-16-Gb-m%E1%BB%9Bi-nguy%C3%AAn-seal-B%E1%BA%A3o-h%C3%A0nh-12-th%C3%A1ng-i.1914567597.49166589841",
+        "confidence": "medium",
+        "note": "Listing Shopee mới nguyên seal có 4 phân loại Clara BW/Colour, dải 5.390.000–5.890.000đ; cần xác nhận đúng bản Colour."
       },
       "fit": {
         "novel": 5,
@@ -692,7 +692,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://help.kobo.com/hc/en-us/articles/360019127093-eReader-features",
       "source_secondary": [
         "https://comparisontabl.es/kobo-e-readers/"
@@ -757,17 +757,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 3990000,
-        "max_vnd": null,
-        "current_or_from_vnd": 3990000,
-        "condition": "new/varies by seller",
-        "availability": "out_of_stock_primary",
-        "last_checked": "2026-09-25",
+        "min_vnd": 5390000,
+        "max_vnd": 5390000,
+        "current_or_from_vnd": 5390000,
+        "condition": "new",
+        "availability": "listed",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND; HLAstore combined page",
-        "source_url": "https://mnd.vn/san-pham",
-        "confidence": "high",
-        "note": "MND lists Clara BW at 3.99m and marks it out of stock; HLA combined Clara BW/Colour page 4.79m–5.39m."
+        "source": "Shopee HLAstore - Kobo Clara BW/Colour listing",
+        "source_url": "https://shopee.vn/M%C3%A1y-%C4%91%E1%BB%8Dc-s%C3%A1ch-Kobo-Clara-%28BW-Colour%29-6inch-16-Gb-m%E1%BB%9Bi-nguy%C3%AAn-seal-B%E1%BA%A3o-h%C3%A0nh-12-th%C3%A1ng-i.1914567597.49166589841",
+        "confidence": "medium",
+        "note": "Listing Shopee mới nguyên seal có 4 phân loại Clara BW/Colour, dải 5.390.000–5.890.000đ; 5.390.000đ là mức thấp nhất, cần chọn đúng BW."
       },
       "fit": {
         "novel": 5,
@@ -782,7 +782,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://help.kobo.com/hc/en-us/articles/360019127093-eReader-features",
       "source_secondary": [
         "https://comparisontabl.es/kobo-e-readers/"
@@ -847,17 +847,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 3280000,
-        "max_vnd": 4890000,
-        "current_or_from_vnd": 3280000,
-        "condition": "mixed/variant dependent",
-        "availability": "listed",
-        "last_checked": "2026-09-25",
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
+        "condition": "new",
+        "availability": "out_of_stock_primary",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Minh Nhật Digital / Shopee snapshot (Metric)",
-        "source_url": "https://mnd.vn/san-pham",
+        "source": "Máy Đọc Sách Việt - BOOX Go 6",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
         "confidence": "high",
-        "note": "Metric snapshot of MND Shopee lists 3.28m with 3.28m–4.89m variants; MND website currently lists from 4.49m."
+        "note": "Trang danh mục đánh dấu BOOX Go 6 đời đầu hết hàng; không dùng giá Gen II thay thế."
       },
       "fit": {
         "novel": 5,
@@ -872,7 +872,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/collections/all-products/6-7",
       "source_secondary": [
         "https://shop.boox.com/products/go6gen2"
@@ -939,17 +939,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 3500000,
-        "max_vnd": 6390000,
-        "current_or_from_vnd": 3500000,
-        "condition": "used/new",
+        "min_vnd": 5290000,
+        "max_vnd": 6020000,
+        "current_or_from_vnd": 5650000,
+        "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Chợ Tốt / Kindle Saigon snapshot",
-        "source_url": "https://www.kindlesaigon.vn/collections/kindle-paperwhite/products/may-doc-sach-kindle-paperwhite-6-12th-2024-32gb-signature",
-        "confidence": "medium",
-        "note": "Giá tham khảo tại thời điểm kiểm tra; có thể thay đổi theo tình trạng, dung lượng và người bán."
+        "source": "Máy Đọc Sách Việt và Thế Giới Di Động",
+        "source_url": "https://www.thegioididong.com/may-tinh-bang-may-doc-sach-kindle",
+        "confidence": "high",
+        "note": "Paperwhite 6 16GB: 5.650.000đ bản có quảng cáo; 6.020.000đ bản không quảng cáo tại TGDĐ. Máy Đọc Sách Việt niêm yết 5.290.000đ; giá thay đổi theo bản quảng cáo và shop."
       },
       "fit": {
         "novel": 5,
@@ -964,7 +964,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
       "source_secondary": [
         "https://comparisontabl.es/kindle-e-readers/"
@@ -1031,17 +1031,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 6690000,
-        "max_vnd": 7990000,
-        "current_or_from_vnd": 6690000,
-        "condition": "new/variant dependent",
-        "availability": "listed",
-        "last_checked": "2026-09-25",
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
+        "condition": "new",
+        "availability": "out_of_stock_primary",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND / Shopee snapshot (Metric)",
-        "source_url": "https://mnd.vn/san-pham",
+        "source": "Máy Đọc Sách Việt - Kindle Colorsoft Signature Edition",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
         "confidence": "high",
-        "note": "MND lists Colorsoft from 6.69m; Metric shows 6.99m–7.99m variants."
+        "note": "Trang danh mục hiện đánh dấu Colorsoft Signature Edition 32GB hết hàng; không giữ giá cũ như giá bán hiện hành."
       },
       "fit": {
         "novel": 5,
@@ -1056,7 +1056,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://comparisontabl.es/kindle-e-readers/",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83"
@@ -1123,17 +1123,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 6690000,
+        "min_vnd": 7990000,
         "max_vnd": 7990000,
-        "current_or_from_vnd": 6690000,
-        "condition": "new/variant dependent",
+        "current_or_from_vnd": 7990000,
+        "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-25",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND / Shopee snapshot (Metric)",
-        "source_url": "https://mnd.vn/san-pham",
+        "source": "Máy Đọc Sách Việt - Kindle Colorsoft 16GB",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
         "confidence": "high",
-        "note": "MND listing is for Colorsoft family; exact 16GB variant not separately isolated on the indexed page."
+        "note": "Giá niêm yết 7.990.000đ; bản Signature Edition cũ đã hết hàng."
       },
       "fit": {
         "novel": 5,
@@ -1148,7 +1148,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://comparisontabl.es/kindle-e-readers/",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83"
@@ -1215,17 +1215,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 6390000,
-        "max_vnd": 7249000,
-        "current_or_from_vnd": 6390000,
+        "min_vnd": 6590000,
+        "max_vnd": 6590000,
+        "current_or_from_vnd": 6590000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Saigon / Websosanh snapshot",
-        "source_url": "https://www.kindlesaigon.vn/collections/kindle-paperwhite/products/may-doc-sach-kindle-paperwhite-6-12th-2024-32gb-signature",
-        "confidence": "medium",
-        "note": "Giá tham khảo tại thời điểm kiểm tra; có thể thay đổi theo tình trạng, dung lượng và người bán."
+        "source": "Máy Đọc Sách Việt - Paperwhite Signature Edition 12",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
+        "confidence": "high",
+        "note": "Giá niêm yết 6.590.000đ cho bản Signature Edition 32GB."
       },
       "fit": {
         "novel": 5,
@@ -1240,7 +1240,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
       "source_secondary": [
         "https://comparisontabl.es/kindle-e-readers/"
@@ -1307,17 +1307,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 3290000,
+        "min_vnd": 3000000,
         "max_vnd": 3790000,
-        "current_or_from_vnd": 3290000,
-        "condition": "new",
+        "current_or_from_vnd": 3790000,
+        "condition": "used/new",
         "availability": "listed",
-        "last_checked": "2026-09-25",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Hà Nội",
-        "source_url": "https://www.bigbuy360.vn/members/kindlehanoi.vn",
+        "source": "Máy Đọc Sách Việt - máy cũ và máy mới Kindle 2024",
+        "source_url": "https://maydocsachviet.vn/san-pham/",
         "confidence": "high",
-        "note": "Kindle Hà Nội Shopee listing shows Kindle Basic 2024 at 3.29m; range varies by variant."
+        "note": "Máy cũ niêm yết khoảng 3.000.000đ; máy mới 3.790.000đ. Không gộp hai tình trạng thành một giá."
       },
       "fit": {
         "novel": 5,
@@ -1332,7 +1332,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://comparisontabl.es/kindle-e-readers/",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83"
@@ -1399,17 +1399,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 5700000,
-        "max_vnd": 5890000,
-        "current_or_from_vnd": 5700000,
-        "condition": "used/imported",
-        "availability": "listed",
-        "last_checked": "2026-09-25",
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
+        "condition": "new",
+        "availability": "out_of_stock_primary",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "TechReader Shopee; MND",
-        "source_url": "https://shopee.vn/M%C3%A1y-%C4%91%E1%BB%8Dc-s%C3%A1ch-Boox-P6-%28Boox-Palma-2%29-H%C3%A0ng-nh%E1%BA%ADp-kh%E1%BA%A9u-c%E1%BA%A5u-h%C3%ACnh-cao-i.5524067.40602058727",
+        "source": "Máy Đọc Sách Việt - BOOX Palma 2",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
         "confidence": "high",
-        "note": "TechReader Shopee lists Boox Palma 2 at 5.7m; MND currently lists from 5.89m."
+        "note": "Trang danh mục đánh dấu BOOX Palma 2 hết hàng; không lấy giá Palma 2 Pro/Palma 3 thay thế."
       },
       "fit": {
         "novel": 5,
@@ -1424,7 +1424,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/collections/all-products/6-7",
       "source_secondary": [
         "https://shop.boox.com/"
@@ -1491,17 +1491,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 6090000,
-        "max_vnd": 6090000,
-        "current_or_from_vnd": 6090000,
+        "min_vnd": 5490000,
+        "max_vnd": 5490000,
+        "current_or_from_vnd": 5490000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee snapshot",
-        "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Giá quan sát khoảng 6,09 triệu."
+        "source": "AKISHOP / Máy Đọc Sách Việt - BOOX Go 6 Gen II",
+        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "confidence": "high",
+        "note": "Giá niêm yết 5.490.000đ."
       },
       "fit": {
         "novel": 5,
@@ -1516,7 +1516,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/products/go6gen2",
       "source_secondary": [
         "https://shop.boox.com/collections/all-products/6-7"
@@ -1584,17 +1584,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 7290000,
-        "max_vnd": 7290000,
-        "current_or_from_vnd": 7290000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-25",
+        "availability": "out_of_stock_primary",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND",
-        "source_url": "https://mnd.vn/san-pham",
+        "source": "Máy Đọc Sách Việt - BOOX Go 7",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
         "confidence": "high",
-        "note": "MND currently lists Boox Go 7 black-and-white from 7.29m."
+        "note": "Trang danh mục đánh dấu BOOX Go 7 hết hàng."
       },
       "fit": {
         "novel": 5,
@@ -1609,7 +1609,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/products/go7",
       "source_secondary": [
         "https://shop.boox.com/collections/goseries"
@@ -1676,17 +1676,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 7190000,
-        "max_vnd": 7190000,
-        "current_or_from_vnd": 7190000,
+        "min_vnd": 8390000,
+        "max_vnd": 8390000,
+        "current_or_from_vnd": 8390000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-25",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND",
-        "source_url": "https://mnd.vn/san-pham",
+        "source": "Máy Đọc Sách Việt - BOOX Go Color 7 Gen II",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
         "confidence": "high",
-        "note": "MND currently lists Boox Go Color 7 Gen 2 from 7.19m."
+        "note": "Giá niêm yết 8.390.000đ."
       },
       "fit": {
         "novel": 5,
@@ -1701,7 +1701,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/products/go7",
       "source_secondary": [
         "https://shop.boox.com/collections/goseries"
@@ -1773,12 +1773,12 @@
         "current_or_from_vnd": 10790000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee snapshot",
-        "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Giá quan sát khoảng 10,79 triệu."
+        "source": "Máy Đọc Sách Việt - BOOX Palma 2 Pro",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
+        "confidence": "high",
+        "note": "Giá niêm yết 10.790.000đ."
       },
       "fit": {
         "novel": 5,
@@ -1793,7 +1793,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/products/palma2pro",
       "source_secondary": [
         "https://shop.boox.com/collections/all-products/6-7"
@@ -1861,17 +1861,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 1620000,
+        "min_vnd": 1990000,
         "max_vnd": 1990000,
-        "current_or_from_vnd": 1620000,
+        "current_or_from_vnd": 1990000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "XTEINK official Vietnam / Shopee snapshot",
-        "source_url": "https://shopee.vn/xteink.vn",
-        "confidence": "medium",
-        "note": "Giá tham khảo tại thời điểm kiểm tra; có thể thay đổi theo tình trạng, dung lượng và người bán."
+        "source": "Xteink Vietnam - X3",
+        "source_url": "https://www.xteink.vn/",
+        "confidence": "high",
+        "note": "Giá niêm yết 1.990.000đ trên website Xteink Vietnam."
       },
       "fit": {
         "novel": 4,
@@ -1886,7 +1886,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.xteink.com/",
       "source_secondary": [
         "https://www.xteink.vn/products/xteink-x3/"
@@ -1940,17 +1940,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 1665000,
-        "max_vnd": 2350000,
-        "current_or_from_vnd": 1665000,
+        "min_vnd": 1500000,
+        "max_vnd": 1500000,
+        "current_or_from_vnd": 1500000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee snapshot",
-        "source_url": "https://shopee.vn/list/xteink",
-        "confidence": "medium",
-        "note": "Giá tham khảo tại thời điểm kiểm tra; có thể thay đổi theo tình trạng, dung lượng và người bán."
+        "source": "Xteink Vietnam - X4",
+        "source_url": "https://www.xteink.vn/products/xteink-x4/",
+        "confidence": "high",
+        "note": "Giá niêm yết 1.500.000đ trên website Xteink Vietnam."
       },
       "fit": {
         "novel": 4,
@@ -1965,7 +1965,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.xteink.com/",
       "source_secondary": [
         "https://www.xteink.com/pages/user-guide"
@@ -2019,17 +2019,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 2180000,
-        "max_vnd": 2180000,
-        "current_or_from_vnd": 2180000,
+        "min_vnd": 2490000,
+        "max_vnd": 2490000,
+        "current_or_from_vnd": 2490000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-10-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee - XTEINK Vietnam listing price before buyer-specific vouchers",
-        "source_url": "https://shopee.vn/xteink.vn",
-        "confidence": "medium",
-        "note": "Giá niêm yết tham khảo trước voucher cá nhân; giá checkout có thể thấp hơn nếu áp mã hợp lệ."
+        "source": "Xteink Vietnam - X4 Pro",
+        "source_url": "https://www.xteink.vn/products/xteink-x4-pro/",
+        "confidence": "high",
+        "note": "Giá niêm yết từ 2.490.000đ trên website Xteink Vietnam; trang hiện hiển thị báo khi có hàng."
       },
       "fit": {
         "novel": 4,
@@ -2044,7 +2044,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.xteink.com/products/xteink-x4-pro-pocket-ereader",
       "source_secondary": [
         "https://www.xteink.com/",
@@ -2113,17 +2113,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 6999000,
-        "max_vnd": 7000000,
-        "current_or_from_vnd": 6999000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
+        "availability": "out_of_stock_primary",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee / Chợ Tốt snapshot",
-        "source_url": "https://shopee.vn/may-tinh-bang-cat.11036030.11036041.11036046",
+        "source": "Máy Đọc Sách Việt - Kindle Scribe 2022",
+        "source_url": "https://maydocsachviet.vn/san-pham/",
         "confidence": "high",
-        "note": "Shopee có Kindle Scribe 2022 like new 6.999.000đ; Chợ Tốt có máy gen 1 64GB khoảng 7 triệu."
+        "note": "Danh mục hiện đánh dấu Scribe 2022 hết hàng; chưa có listing hiện hành đủ tin cậy."
       },
       "fit": {
         "novel": 4,
@@ -2138,7 +2138,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://comparisontabl.es/kindle-e-readers/",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83"
@@ -2206,17 +2206,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 4490000,
-        "max_vnd": null,
-        "current_or_from_vnd": 4490000,
-        "condition": "new/variant dependent",
+        "min_vnd": 6000000,
+        "max_vnd": 6000000,
+        "current_or_from_vnd": 6000000,
+        "condition": "used",
         "availability": "listed",
-        "last_checked": "2026-09-25",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MND",
-        "source_url": "https://mnd.vn/san-pham",
+        "source": "Máy Đọc Sách Việt - Kobo Libra Colour used",
+        "source_url": "https://maydocsachviet.vn/san-pham/",
         "confidence": "high",
-        "note": "MND currently lists Kobo Libra Colour from 4.49m."
+        "note": "Máy cũ niêm yết 6.000.000đ; giá gạch 6.500.000đ."
       },
       "fit": {
         "novel": 5,
@@ -2231,7 +2231,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://help.kobo.com/hc/en-us/articles/360019127093-eReader-features",
       "source_secondary": [
         "https://comparisontabl.es/kobo-e-readers/"
@@ -2296,17 +2296,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 11000000,
-        "max_vnd": 12390000,
-        "current_or_from_vnd": 11000000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "VN marketplace snapshot",
         "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Khoảng 11–12,39 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 4,
@@ -2321,7 +2321,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://help.kobo.com/hc/en-us/articles/360019127093-eReader-features",
       "source_secondary": [
         "https://comparisontabl.es/kobo-e-readers/"
@@ -2388,17 +2388,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 14890000,
-        "max_vnd": 14890000,
-        "current_or_from_vnd": 14890000,
+        "min_vnd": 12390000,
+        "max_vnd": 12390000,
+        "current_or_from_vnd": 12390000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "VN marketplace snapshot",
-        "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Giá quan sát khoảng 14,89 triệu."
+        "source": "AKISHOP / Máy Đọc Sách Việt - BOOX Go 10.3 Gen II",
+        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "confidence": "high",
+        "note": "Giá niêm yết 12.390.000đ."
       },
       "fit": {
         "novel": 4,
@@ -2413,7 +2413,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/products/go103gen2",
       "source_secondary": [
         "https://shop.boox.com/collections/goseries"
@@ -2482,16 +2482,16 @@
       "budget_hint_vn": "7plus",
       "price_vn": {
         "min_vnd": 14590000,
-        "max_vnd": 16480000,
+        "max_vnd": 14590000,
         "current_or_from_vnd": 14590000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-27",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "VN marketplace snapshot",
-        "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Khoảng 14,59–16,48 triệu tùy cấu hình/người bán."
+        "source": "AKISHOP / Máy Đọc Sách Việt - BOOX Note Air5 C",
+        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "confidence": "high",
+        "note": "Giá niêm yết 14.590.000đ."
       },
       "fit": {
         "novel": 4,
@@ -2506,7 +2506,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-25",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/products/noteair5c",
       "source_secondary": [
         "https://shop.boox.com/collections/all-products/note-series"
@@ -2579,12 +2579,12 @@
         "current_or_from_vnd": null,
         "condition": null,
         "availability": "unknown",
-        "last_checked": null,
-        "status": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": null,
         "source_url": null,
-        "confidence": null,
-        "note": "Chưa có giá VN hiện tại đủ tin cậy trong dữ liệu Wizard."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -2599,7 +2599,7 @@
       "data_confidence": "high",
       "critical_fields_ok": false,
       "status": "Reference",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.ireader.com/",
       "source_secondary": [
         "https://www.ithome.com/0/741/904.htm"
@@ -2653,17 +2653,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 7650000,
-        "max_vnd": 7650000,
-        "current_or_from_vnd": 7650000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "VN marketplace snapshot",
         "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Giá quan sát khoảng 7,65 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -2678,7 +2678,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.ireader.com/",
       "source_secondary": [
         "https://www.ithome.com/0/848/460.htm"
@@ -2732,17 +2732,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 4650000,
-        "max_vnd": 6720000,
-        "current_or_from_vnd": 4650000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Shopee snapshot",
         "source_url": "https://shopee.vn/",
-        "confidence": "medium",
-        "note": "Khoảng 4,65–6,72 triệu tùy cấu hình/người bán."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -2757,7 +2757,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.ireader.com/",
       "source_secondary": [
         "https://www.ithome.com/0/840/698.htm"
@@ -2811,17 +2811,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check current model/firmware support.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 900000,
-        "max_vnd": 1250000,
-        "current_or_from_vnd": 1200000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Kindle Hà Nội / Điện Máy Xanh snapshot",
         "source_url": "https://kindlehanoi.vn/danh-muc-san-pham/kindle-sale/",
-        "confidence": "high",
-        "note": "Các mức đang niêm yết quanh 1,2–1,25 triệu; một số tin máy cũ có thể thấp hơn."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -2836,7 +2836,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://maydocsach.gitbook.io/guide/lua-chon-may-doc-sach-phu-hop/may-doc-sach-gia-duoi-1-trieu",
       "source_secondary": [
         "https://sieuthidienmayxanh.vn/san-pham/may-doc-sach-kindle-paperwhite-1-5th-kindle-ppw1-co-den-nen-man-hinh-6-212ppi-2gb-luu-tru-tren-2000-ebook-l-82642"
@@ -2889,17 +2889,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check current model/firmware support.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 1200000,
-        "max_vnd": 1890000,
-        "current_or_from_vnd": 1200000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Kindle Hà Nội / Shopee snapshot",
         "source_url": "https://kindlehanoi.vn/san-pham/may-doc-sach-kindle-paperwhite-gen-2-6th-ppw2-used/",
-        "confidence": "high",
-        "note": "Kindle Hà Nội đang niêm yết khoảng 1,2–1,35 triệu; Shopee có biến thể cao hơn."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -2914,7 +2914,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://kindlehanoi.vn/san-pham/may-doc-sach-kindle-paperwhite-gen-2-6th-ppw2-used/",
       "source_secondary": [],
       "editorial_notes": "PPW2 thuộc nhóm máy cũ; giá thực tế phụ thuộc dung lượng và tình trạng.",
@@ -2964,17 +2964,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check current model/firmware support.",
       "budget_hint_vn": "1to2",
       "price_vn": {
-        "min_vnd": 990000,
-        "max_vnd": 1200000,
-        "current_or_from_vnd": 990000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Kindle Hà Nội snapshot",
         "source_url": "https://kindlehanoi.vn/danh-muc-san-pham/kindle-sale/",
-        "confidence": "high",
-        "note": "Có niêm yết Used Very Good 990.000đ; các biến thể khác có thể quanh 1,2 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -2989,7 +2989,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://kindlehanoi.vn/danh-muc-san-pham/kindle-sale/",
       "source_secondary": [],
       "editorial_notes": "Không có front light; nếu chọn đọc đêm thường xuyên Wizard sẽ loại model này.",
@@ -3039,17 +3039,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check current model/firmware support.",
       "budget_hint_vn": "u1",
       "price_vn": {
-        "min_vnd": 500000,
-        "max_vnd": 1000000,
-        "current_or_from_vnd": 1000000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "listed",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Chợ Tốt / Kindle Hà Nội / Shopee snapshot",
         "source_url": "https://kindlehanoi.vn/danh-muc-san-pham/kindle-sale/",
-        "confidence": "high",
-        "note": "Có các tin máy cũ khoảng 500.000–1.000.000đ; tình trạng máy ảnh hưởng mạnh đến giá."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -3064,7 +3064,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://kindlehanoi.vn/danh-muc-san-pham/kindle-sale/",
       "source_secondary": [
         "https://www.chotot.com/tags/mua-ban-may-tinh-bang/may-doc-sach-gia-duoi-1-trieu"
@@ -3116,17 +3116,17 @@
       "jailbreak_fw_scope": "Không cần jailbreak cho hướng tùy biến/KOReader cộng đồng được Wizard mô tả.",
       "budget_hint_vn": "u1",
       "price_vn": {
-        "min_vnd": 480000,
-        "max_vnd": 1000000,
-        "current_or_from_vnd": 680000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used",
-        "availability": "marketplace",
-        "last_checked": "2026-09-27",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Chợ Tốt / nguồn máy cũ",
         "source_url": "https://www.chotot.com/tags/mua-ban-may-tinh-bang-kobo-rakuten-gia-duoi-2-trieu-tp-ho-chi-minh-sfuQusmDYcqbLy",
-        "confidence": "medium",
-        "note": "Các tin gần đây/đã hết hạn ghi nhận khoảng 480.000–1.000.000đ; giá phụ thuộc tình trạng và phụ kiện."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -3141,7 +3141,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-09-27",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.chotot.com/tags/mua-ban-may-tinh-bang-kobo-rakuten-gia-duoi-2-trieu-tp-ho-chi-minh-sfuQusmDYcqbLy",
       "source_secondary": [
         "https://maydocsach.gitbook.io/guide/lua-chon-may-doc-sach-phu-hop/may-doc-sach-gia-duoi-1-trieu"
@@ -3203,17 +3203,17 @@
       "weight_g": 131,
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 2250000,
-        "max_vnd": 4290000,
-        "current_or_from_vnd": 2475000,
-        "condition": "used / likenew",
+        "min_vnd": 1680000,
+        "max_vnd": 1680000,
+        "current_or_from_vnd": 1680000,
+        "condition": "used",
         "availability": "listed",
-        "last_checked": "2026-09-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Hà Nội / Websosanh snapshot",
-        "source_url": "https://kindlehanoi.vn/san-pham/kindle-oasis-1-8th-likenew/",
-        "confidence": "high",
-        "note": "Giá thay đổi mạnh theo tình trạng; máy kèm charging cover."
+        "source": "Chợ Tốt - tin Kindle Oasis 1",
+        "source_url": "https://www.chotot.com/tags/mua-ban-may-tinh-bang/may-doc-sach",
+        "confidence": "medium",
+        "note": "Tin đăng mới ghi 1.680.000đ kèm ốp sạc; giá máy cũ, cần kiểm tra tình trạng pin/màn."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kindle",
       "affiliate_url": "https://s.shopee.vn/4fwb87TB0T",
@@ -3230,7 +3230,8 @@
         "used_market"
       ],
       "os": "KindleOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "kindle",
@@ -3281,17 +3282,17 @@
       "weight_g": 194,
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 3390000,
-        "max_vnd": 5490000,
-        "current_or_from_vnd": 3590000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "used / likenew; 8/32GB variants",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Kindle Hà Nội",
         "source_url": "https://kindlehanoi.vn/san-pham/may-doc-sach-kindle-oasis-2-9th-man-hinh-7inch-300ppi-bo-nho-8gb-ram-512-chong-nuoc-ipx8-audible-darkmode/",
-        "confidence": "high",
-        "note": "Khoảng giá theo dung lượng và tình trạng; 8GB/32GB."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kindle",
       "affiliate_url": "https://s.shopee.vn/5fp8K1F1UW",
@@ -3308,7 +3309,8 @@
         "used_market"
       ],
       "os": "KindleOS",
-      "auto_rotation": false
+      "auto_rotation": false,
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "kindle",
@@ -3359,17 +3361,17 @@
       "weight_g": 188,
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 3990000,
-        "max_vnd": 4590000,
-        "current_or_from_vnd": 4590000,
-        "condition": "used / new / 8-32GB variants",
+        "min_vnd": 4000000,
+        "max_vnd": 4000000,
+        "current_or_from_vnd": 4000000,
+        "condition": "used",
         "availability": "listed",
-        "last_checked": "2026-09-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Hà Nội",
-        "source_url": "https://kindlehanoi.vn/danh-muc-san-pham/kindle-oasis/",
+        "source": "Máy Đọc Sách Việt - Kindle Oasis 3 used",
+        "source_url": "https://maydocsachviet.vn/san-pham/",
         "confidence": "high",
-        "note": "Khoảng 3,99–4,59 triệu theo dung lượng/tình trạng; 8GB và 32GB."
+        "note": "Máy cũ niêm yết 4.000.000đ (giá gạch 4.600.000đ)."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kindle",
       "affiliate_url": "https://s.shopee.vn/60RyifQ4oK",
@@ -3399,7 +3401,8 @@
         "source_url": "https://haikindle.vn/cua-hang/",
         "confidence": "high",
         "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "kindle",
@@ -3450,17 +3453,17 @@
       "weight_g": 433,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 12990000,
-        "max_vnd": 12990000,
-        "current_or_from_vnd": 12990000,
-        "condition": "new; 16/32/64GB variants",
+        "min_vnd": 8000000,
+        "max_vnd": 8000000,
+        "current_or_from_vnd": 8000000,
+        "condition": "used",
         "availability": "listed",
-        "last_checked": "2026-09-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Scribe Vietnam",
-        "source_url": "https://www.kindlescribe.vn/san-pham/kindle-scribe-2024/",
+        "source": "Máy Đọc Sách Việt - Kindle Scribe 2024 máy cũ",
+        "source_url": "https://maydocsachviet.vn/san-pham/",
         "confidence": "high",
-        "note": "Giá niêm yết tham khảo 12,99 triệu; dung lượng 16/32/64GB."
+        "note": "Máy cũ đang niêm yết khoảng 8.000.000đ; các biến thể máy mới trên trang Kindle đang hết hàng."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kindle",
       "affiliate_url": "https://s.shopee.vn/LnbyJSmJa",
@@ -3487,7 +3490,8 @@
         "source_url": "https://haikindle.vn/cua-hang/",
         "confidence": "high",
         "note": "Giá theo tình trạng/dung lượng; lấy mức thấp nhất làm giá khởi điểm, chưa bao gồm phụ kiện tùy chọn."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "kindle",
@@ -3538,17 +3542,17 @@
       "weight_g": 400,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 17490000,
-        "max_vnd": 17490000,
-        "current_or_from_vnd": 17490000,
-        "condition": "new; 32/64GB variants",
+        "min_vnd": 17790000,
+        "max_vnd": 17790000,
+        "current_or_from_vnd": 17790000,
+        "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Scribe Vietnam",
-        "source_url": "https://www.kindlescribe.vn/san-pham/kindle-scribe-3-co-den/",
+        "source": "Máy Đọc Sách Việt - Kindle Scribe 3",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
         "confidence": "high",
-        "note": "Giá niêm yết tham khảo 17,49 triệu; 32/64GB."
+        "note": "Giá niêm yết 17.790.000đ."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kindle",
       "affiliate_url": "https://s.shopee.vn/9zy7U7GXN0",
@@ -3575,7 +3579,8 @@
         "source_url": "https://www.kindlescribe.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết 17.490.000đ."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "kindle",
@@ -3626,17 +3631,17 @@
       "weight_g": 400,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 14990000,
-        "max_vnd": 14990000,
-        "current_or_from_vnd": 14990000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new; 16GB",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Kindle Scribe Vietnam",
         "source_url": "https://www.kindlescribe.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết tham khảo 14,99 triệu; 16GB."
+        "confidence": "low",
+        "note": "Chưa tìm được nguồn giá hiện hành đủ tin cậy cho đúng model và biến thể vào 12/12/2026; giá được để trống để tránh gợi ý sai ngân sách."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kindle",
       "affiliate_url": "https://s.shopee.vn/5q8YWZOgtO",
@@ -3666,7 +3671,8 @@
         "source_url": "https://www.kindlescribe.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết 14.990.000đ."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "kindle",
@@ -3717,17 +3723,17 @@
       "weight_g": 400,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 21990000,
-        "max_vnd": 21990000,
-        "current_or_from_vnd": 21990000,
-        "condition": "new; 32/64GB variants",
+        "min_vnd": 22590000,
+        "max_vnd": 22590000,
+        "current_or_from_vnd": 22590000,
+        "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Kindle Scribe Vietnam",
-        "source_url": "https://www.kindlescribe.vn/san-pham/kindle-scribe-colorsoft/",
+        "source": "Máy Đọc Sách Việt - Kindle Scribe Colorsoft",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
         "confidence": "high",
-        "note": "Giá niêm yết tham khảo 21,99 triệu; 32/64GB."
+        "note": "Giá niêm yết 22.590.000đ."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kindle",
       "affiliate_url": "https://s.shopee.vn/9AP0Ud9DWo",
@@ -3754,7 +3760,8 @@
         "source_url": "https://www.kindlescribe.vn/san-pham/",
         "confidence": "high",
         "note": "Kindle Scribe Vietnam niêm yết 21.990.000đ; AKISHOP hiển thị bản 32/64GB từ 22.590.000–23.990.000đ."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "kobo",
@@ -3805,17 +3812,17 @@
       "weight_g": 240,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 6990000,
-        "max_vnd": 8490000,
-        "current_or_from_vnd": 8490000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new / like new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Kindle Hà Nội / Akishop",
         "source_url": "https://kindlehanoi.vn/san-pham/may-doc-sach-kobo-sage-man-hinh-cam-ung-e-ink-carta-1200-8-hd/",
-        "confidence": "high",
-        "note": "Giá quan sát 6,99–8,49 triệu tùy tình trạng; Akishop hiện niêm yết 8,49 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kobo",
       "affiliate_url": "https://s.shopee.vn/1Alaxwxzl",
@@ -3843,7 +3850,8 @@
         "source_url": "https://akishop.com.vn/may-doc-sach?brand=kobo",
         "confidence": "high",
         "note": "Giá niêm yết 8.490.000đ."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -3894,17 +3902,17 @@
       "weight_g": 364,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 13110000,
+        "min_vnd": 13390000,
         "max_vnd": 13390000,
-        "current_or_from_vnd": 13110000,
+        "current_or_from_vnd": 13390000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-09-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Thế Giới Di Động / VietITPro",
-        "source_url": "https://www.thegioididong.com/may-doc-sach/may-doc-sach-boox-go-10-3-gen-ii-lumi",
+        "source": "AKISHOP / Máy Đọc Sách Việt - BOOX Go 10.3 Gen II Lumi",
+        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
         "confidence": "high",
-        "note": "TGDĐ niêm yết 13,11 triệu; VietITPro niêm yết 13,39 triệu tại thời điểm kiểm tra."
+        "note": "Giá niêm yết 13.390.000đ."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-boox",
       "affiliate_url": "https://s.shopee.vn/4VdAuwTcqR",
@@ -3932,7 +3940,8 @@
         "source_url": "https://akishop.com.vn/may-doc-sach?brand=boox",
         "confidence": "high",
         "note": "Giá niêm yết 13.390.000đ."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -3993,17 +4002,17 @@
       "storage_gb": 32,
       "weight_g": 190,
       "price_vn": {
-        "min_vnd": 4490000,
-        "max_vnd": 4490000,
-        "current_or_from_vnd": 4490000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 4,49 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://www.meebook.vn/san-pham/",
       "editorial_notes": "E6 là mẫu 6 inch có phím chuyển trang; 300ppi, Android 11, front light và hỗ trợ microSD.",
@@ -4024,7 +4033,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4085,17 +4095,17 @@
       "storage_gb": 32,
       "weight_g": 190,
       "price_vn": {
-        "min_vnd": 3300000,
-        "max_vnd": 3300000,
-        "current_or_from_vnd": 3300000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 3,30 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://maydocsachtot.com/san-pham/meebook-m6/",
       "editorial_notes": "M6: 6 inch, 300ppi, Android 11, 3GB/32GB, front light và microSD.",
@@ -4116,7 +4126,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4177,17 +4188,17 @@
       "storage_gb": 32,
       "weight_g": 180,
       "price_vn": {
-        "min_vnd": 4490000,
-        "max_vnd": 4490000,
-        "current_or_from_vnd": 4490000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 4,49 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://maydocsachtot.com/san-pham/meebook-m6c/",
       "editorial_notes": "M6C: Kaleido 3, 300ppi đen trắng/150ppi màu, Android 11, 3GB/32GB, microSD.",
@@ -4208,7 +4219,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4269,17 +4281,17 @@
       "storage_gb": 32,
       "weight_g": 235,
       "price_vn": {
-        "min_vnd": 4390000,
-        "max_vnd": 4390000,
-        "current_or_from_vnd": 4390000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam / Máy Đọc Sách Tốt",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 4,39 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://maydocsachtot.com/san-pham/meebook-m7/",
       "editorial_notes": "M7: 6,8 inch Carta 1200, 300ppi, Android 11, nút chuyển trang, microSD và đèn ấm.",
@@ -4300,7 +4312,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4361,17 +4374,17 @@
       "storage_gb": 32,
       "weight_g": 215,
       "price_vn": {
-        "min_vnd": 5490000,
-        "max_vnd": 5490000,
-        "current_or_from_vnd": 5490000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam / Máy Đọc Sách Tốt",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 5,49 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://maydocsachtot.com/san-pham/meebook-g7s/",
       "editorial_notes": "G7S: 7 inch Carta 1300, 300ppi, nút chuyển trang, Android, microSD và đèn ấm.",
@@ -4392,7 +4405,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4453,17 +4467,17 @@
       "storage_gb": 64,
       "weight_g": 230,
       "price_vn": {
-        "min_vnd": 7390000,
-        "max_vnd": 7390000,
-        "current_or_from_vnd": 7390000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam / Máy Đọc Sách Tốt",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 7,39 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://maydocsachtot.com/san-pham/meebook-g7c/",
       "editorial_notes": "G7C: Kaleido 3, 300ppi đen trắng/150ppi màu, Android 14, nút chuyển trang, microSD và bút.",
@@ -4484,7 +4498,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4545,17 +4560,17 @@
       "storage_gb": 64,
       "weight_g": 257,
       "price_vn": {
-        "min_vnd": 6690000,
-        "max_vnd": 6690000,
-        "current_or_from_vnd": 6690000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam / Máy Đọc Sách Tốt",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 6,69 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://maydocsachtot.com/san-pham/meebook-m8/",
       "editorial_notes": "M8: 7,8 inch Carta 300ppi, Android 14, 4GB/64GB, microSD 1TB, bút ghi chú và đèn ấm.",
@@ -4576,7 +4591,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4637,17 +4653,17 @@
       "storage_gb": 64,
       "weight_g": 304,
       "price_vn": {
-        "min_vnd": 8990000,
-        "max_vnd": 8990000,
-        "current_or_from_vnd": 8990000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam / Máy Đọc Sách Tốt",
         "source_url": "https://www.meebook.vn/san-pham/",
-        "confidence": "high",
-        "note": "Giá niêm yết 8,99 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://maydocsachtot.com/san-pham/meebook-m8c/",
       "editorial_notes": "M8C: Kaleido 3 300ppi đen trắng/150ppi màu, Android 14, 4GB/64GB, microSD, bút và đèn ấm.",
@@ -4668,7 +4684,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "ecosystem": "android",
@@ -4729,17 +4746,17 @@
       "storage_gb": 64,
       "weight_g": 435,
       "price_vn": {
-        "min_vnd": 8990000,
-        "max_vnd": 8990000,
-        "current_or_from_vnd": 8990000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-09-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Meebook Việt Nam",
         "source_url": "https://www.meebook.vn/san-pham/meebook-m103/",
-        "confidence": "high",
-        "note": "Giá niêm yết 8,99 triệu."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "source_primary": "https://www.meebook.vn/san-pham/meebook-m103/",
       "editorial_notes": "M103: 10,3 inch 227ppi, Android 11, 4GB/64GB, microSD tới 1TB, Wacom, front light ấm/lạnh.",
@@ -4760,7 +4777,8 @@
         "source_url": "https://www.meebook.vn/san-pham/",
         "confidence": "high",
         "note": "Giá niêm yết trực tiếp trên website Meebook Việt Nam."
-      }
+      },
+      "last_verified": "2026-12-12"
     },
     {
       "id": "kindle_basic_2026",
@@ -4801,17 +4819,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 5890000,
-        "max_vnd": 5890000,
-        "current_or_from_vnd": 5890000,
+        "min_vnd": 5500000,
+        "max_vnd": 6600000,
+        "current_or_from_vnd": 5500000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-10-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee - giá niêm yết trước voucher do người dùng cung cấp",
-        "source_url": "https://s.shopee.vn/7AefbOmQWu",
-        "confidence": "medium",
-        "note": "Giá niêm yết Shopee trước voucher do người dùng cung cấp ngày 28/10/2026; giá thanh toán có thể thấp hơn nếu áp mã hợp lệ."
+        "source": "Máy Đọc Sách Việt - New Kindle 2026 16GB/32GB",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
+        "confidence": "high",
+        "note": "16GB niêm yết 5.500.000đ; 32GB niêm yết 6.600.000đ. Giá trước voucher."
       },
       "fit": {
         "novel": 5,
@@ -4826,7 +4844,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.aboutamazon.com/news/devices/new-kindle-lineup-2026",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
@@ -4892,17 +4910,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 10485000,
-        "max_vnd": 10485000,
-        "current_or_from_vnd": 10485000,
+        "min_vnd": 6600000,
+        "max_vnd": 6600000,
+        "current_or_from_vnd": 6600000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-10-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee - giá niêm yết trước voucher do người dùng cung cấp",
-        "source_url": "https://s.shopee.vn/1gJj3dl0JF",
-        "confidence": "medium",
-        "note": "Giá niêm yết Shopee trước voucher do người dùng cung cấp ngày 28/10/2026; giá thanh toán có thể thấp hơn nếu áp mã hợp lệ."
+        "source": "Máy Đọc Sách Việt - New Kindle 2026 32GB",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
+        "confidence": "high",
+        "note": "Dùng mức 32GB 6.600.000đ làm giá tham khảo; shop không tách riêng SKU vỏ nhôm trong trang danh mục, cần xác minh đúng biến thể trước khi mua."
       },
       "fit": {
         "novel": 5,
@@ -4917,7 +4935,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.aboutamazon.com/news/devices/new-kindle-lineup-2026",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
@@ -4983,17 +5001,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 17235000,
-        "max_vnd": 17235000,
-        "current_or_from_vnd": 17235000,
+        "min_vnd": 10800000,
+        "max_vnd": 11500000,
+        "current_or_from_vnd": 10800000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-10-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee - giá niêm yết trước voucher do người dùng cung cấp",
-        "source_url": "https://s.shopee.vn/2BFzeaDyZA",
-        "confidence": "medium",
-        "note": "Giá niêm yết Shopee trước voucher do người dùng cung cấp ngày 28/10/2026; giá thanh toán có thể thấp hơn nếu áp mã hợp lệ."
+        "source": "Máy Đọc Sách Việt - Colorsoft 2026 và Colorsoft Signature 2026",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
+        "confidence": "high",
+        "note": "Colorsoft 2026 16GB 10.800.000đ; Signature Edition 11.500.000đ. Hai biến thể được phân biệt theo SKU."
       },
       "fit": {
         "novel": 5,
@@ -5008,7 +5026,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.aboutamazon.com/news/devices/new-kindle-lineup-2026",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
@@ -5074,17 +5092,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 6000000,
-        "max_vnd": 6000000,
-        "current_or_from_vnd": 6000000,
+        "min_vnd": null,
+        "max_vnd": null,
+        "current_or_from_vnd": null,
         "condition": "new",
-        "availability": "listed",
-        "last_checked": "2026-10-28",
-        "status": "observed",
+        "availability": "unknown",
+        "last_checked": "2026-12-12",
+        "status": "needs_recheck",
         "source": "Shopee - giá niêm yết trước voucher do người dùng cung cấp",
         "source_url": "https://s.shopee.vn/8Kqd01x5ga",
-        "confidence": "medium",
-        "note": "Giá niêm yết Shopee trước voucher do người dùng cung cấp ngày 28/10/2026; giá thanh toán có thể thấp hơn nếu áp mã hợp lệ."
+        "confidence": "low",
+        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
       },
       "fit": {
         "novel": 5,
@@ -5099,7 +5117,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.aboutamazon.com/news/devices/new-kindle-lineup-2026",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
@@ -5152,17 +5170,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 11085000,
-        "max_vnd": 11085000,
-        "current_or_from_vnd": 11085000,
+        "min_vnd": 7500000,
+        "max_vnd": 8800000,
+        "current_or_from_vnd": 7500000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-10-28",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee - giá niêm yết trước voucher do người dùng cung cấp",
-        "source_url": "https://s.shopee.vn/5AtbEG2ZVG",
-        "confidence": "medium",
-        "note": "Giá niêm yết Shopee trước voucher do người dùng cung cấp ngày 28/10/2026; giá thanh toán có thể thấp hơn nếu áp mã hợp lệ."
+        "source": "Máy Đọc Sách Việt - Paperwhite 2026 / Signature Edition 2026",
+        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
+        "confidence": "high",
+        "note": "Paperwhite 2026 16GB 7.500.000đ; Signature Edition 32GB 8.800.000đ."
       },
       "fit": {
         "novel": 5,
@@ -5177,7 +5195,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-10-28",
+      "last_verified": "2026-12-12",
       "source_primary": "https://www.aboutamazon.com/news/devices/new-kindle-lineup-2026",
       "source_secondary": [
         "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
@@ -5244,16 +5262,16 @@
       "budget_hint_vn": "2to4",
       "price_vn": {
         "min_vnd": 2790000,
-        "max_vnd": 3348000,
+        "max_vnd": 2790000,
         "current_or_from_vnd": 2790000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-12-06",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "AKISHOP; Shopee MayDocSachTot listing",
-        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "source": "AKISHOP - BOOX Picco",
+        "source_url": "https://akishop.com.vn/san-pham/may-doc-sach-boox-picco",
         "confidence": "high",
-        "note": "AKISHOP niêm yết 2.790.000đ; Shopee MayDocSachTot hiển thị 3.348.000đ. Giá phụ thuộc shop/biến thể, chưa trừ voucher."
+        "note": "Giá niêm yết 2.790.000đ tại nhà phân phối BOOX."
       },
       "fit": {
         "novel": 4,
@@ -5268,7 +5286,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "source_primary": "https://shop.boox.com/products/picco",
       "source_secondary": [
         "https://akishop.com.vn/thuong-hieu/boox",
@@ -5336,17 +5354,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 2290000,
-        "max_vnd": 2290000,
-        "current_or_from_vnd": 2290000,
+        "min_vnd": 1990000,
+        "max_vnd": 1990000,
+        "current_or_from_vnd": 1990000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-12-06",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Shopee MayDocSachTot HN/HCM listings",
-        "source_url": "https://shopee.vn/M%C3%A1y-%C4%91%E1%BB%8Dc-s%C3%A1ch-Metalio-E-INK-4-C%E1%BB%A1-m%C3%A0n-3.97-Kh%C3%B4ng-%C4%90%C3%A8n-n%E1%BB%81n-B%E1%BA%A3o-h%C3%A0nh-12-th%C3%A1ng-T%E1%BA%B7ng-kho-s%C3%A1ch-VIP-MDST-HN-i.1931733035.52570047231",
+        "source": "Metalio Việt Nam - E-INK 4",
+        "source_url": "https://www.metalio.vn/products/metalio-eink-4/",
         "confidence": "high",
-        "note": "Giá niêm yết Shopee 2.290.000đ trước voucher; không dùng giá sau voucher 1.946.500đ cho bộ lọc ngân sách."
+        "note": "Giá đặt trước chính thức 1.990.000đ gồm VAT; trang ghi đang nhận đặt trước."
       },
       "fit": {
         "novel": 3,
@@ -5361,7 +5379,7 @@
       "data_confidence": "medium",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "source_primary": "https://github.com/CloudZao/Metalio-E-INK4",
       "source_secondary": [
         "https://maydocsachtot.com/danh-muc/may-doc-sach/may-doc-sach-metalio/",
@@ -5429,17 +5447,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 2890000,
+        "min_vnd": 2990000,
         "max_vnd": 2990000,
-        "current_or_from_vnd": 2890000,
+        "current_or_from_vnd": 2990000,
         "condition": "new",
         "availability": "listed",
-        "last_checked": "2026-12-06",
+        "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "MayDocSachTot product category and product page",
-        "source_url": "https://maydocsachtot.com/danh-muc/may-doc-sach/may-doc-sach-metalio/",
+        "source": "Metalio Việt Nam - E-INK 4 Plus",
+        "source_url": "https://www.metalio.vn/products/metalio-eink-4-plus/",
         "confidence": "high",
-        "note": "Danh mục hiện niêm yết từ 2.890.000đ; trang sản phẩm riêng từng ghi 2.990.000đ. Chưa trừ voucher."
+        "note": "Giá chính hãng 2.990.000đ gồm VAT; trang ghi đang nhận đặt trước."
       },
       "fit": {
         "novel": 4,
@@ -5454,7 +5472,7 @@
       "data_confidence": "high",
       "critical_fields_ok": true,
       "status": "Wizard-ready",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "source_primary": "https://github.com/CloudZao/Metalio-E-INK4-Plus",
       "source_secondary": [
         "https://maydocsachtot.com/san-pham/may-doc-sach-metalio-e-ink-4-plus/",
