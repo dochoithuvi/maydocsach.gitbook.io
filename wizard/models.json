@@ -1399,17 +1399,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": null,
-        "max_vnd": null,
-        "current_or_from_vnd": null,
+        "min_vnd": 5890000,
+        "max_vnd": 5890000,
+        "current_or_from_vnd": 5890000,
         "condition": "new",
-        "availability": "out_of_stock_primary",
+        "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Máy Đọc Sách Việt - BOOX Palma 2",
-        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
-        "confidence": "high",
-        "note": "Trang danh mục đánh dấu BOOX Palma 2 hết hàng; không lấy giá Palma 2 Pro/Palma 3 thay thế."
+        "source": "MND - Boox Palma 2 (2 phiên bản)",
+        "source_url": "https://mnd.vn/san-pham",
+        "confidence": "medium",
+        "note": "Danh mục MND hiện có sản phẩm Boox Palma 2 từ 5.890.000đ, không gắn nhãn hết hàng. Giá từ; cần chọn đúng biến thể trước khi đặt."
       },
       "fit": {
         "novel": 5,
