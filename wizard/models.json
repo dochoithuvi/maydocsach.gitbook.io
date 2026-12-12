@@ -939,17 +939,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "4to7",
       "price_vn": {
-        "min_vnd": 5290000,
+        "min_vnd": 5650000,
         "max_vnd": 6020000,
         "current_or_from_vnd": 5650000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Máy Đọc Sách Việt và Thế Giới Di Động",
-        "source_url": "https://www.thegioididong.com/may-tinh-bang-may-doc-sach-kindle",
+        "source": "Thế Giới Di Động - Paperwhite 6 16GB bản có quảng cáo / không quảng cáo",
+        "source_url": "https://www.thegioididong.com/may-doc-sach",
         "confidence": "high",
-        "note": "Paperwhite 6 16GB: 5.650.000đ bản có quảng cáo; 6.020.000đ bản không quảng cáo tại TGDĐ. Máy Đọc Sách Việt niêm yết 5.290.000đ; giá thay đổi theo bản quảng cáo và shop."
+        "note": "Listing đang hiển thị 5.650.000đ bản có quảng cáo và 6.020.000đ bản không quảng cáo; đây là giá niêm yết tại trang sản phẩm trước voucher, phân biệt theo biến thể quảng cáo."
       },
       "fit": {
         "novel": 5,
@@ -1124,16 +1124,16 @@
       "budget_hint_vn": "7plus",
       "price_vn": {
         "min_vnd": 7990000,
-        "max_vnd": 7990000,
+        "max_vnd": 8730000,
         "current_or_from_vnd": 7990000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Máy Đọc Sách Việt - Kindle Colorsoft 16GB",
-        "source_url": "https://maydocsachviet.vn/may-doc-sach-kindle/?filter_product_brand=212&filtering=1",
-        "confidence": "high",
-        "note": "Giá niêm yết 7.990.000đ; bản Signature Edition cũ đã hết hàng."
+        "source": "Máy Đọc Sách Việt và Thế Giới Di Động - Kindle Colorsoft 16GB",
+        "source_url": "https://www.thegioididong.com/may-doc-sach",
+        "confidence": "medium",
+        "note": "Hai listing đang hiển thị 7.990.000đ và 8.730.000đ cho Colorsoft 16GB; kiểm tra đúng bản 16GB, không lấy giá Signature 32GB."
       },
       "fit": {
         "novel": 5,
@@ -1307,17 +1307,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 3000000,
-        "max_vnd": 3790000,
-        "current_or_from_vnd": 3790000,
-        "condition": "used/new",
+        "min_vnd": 4220000,
+        "max_vnd": 4500000,
+        "current_or_from_vnd": 4220000,
+        "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Máy Đọc Sách Việt - máy cũ và máy mới Kindle 2024",
-        "source_url": "https://maydocsachviet.vn/san-pham/",
+        "source": "Thế Giới Di Động - Kindle 2024 16GB bản có quảng cáo / New Kindle 2024",
+        "source_url": "https://www.thegioididong.com/may-doc-sach-kindle",
         "confidence": "high",
-        "note": "Máy cũ niêm yết khoảng 3.000.000đ; máy mới 3.790.000đ. Không gộp hai tình trạng thành một giá."
+        "note": "Listing hiện có bản quảng cáo 4.220.000đ và bản New Kindle 2024 4.500.000đ; chỉ ghi giá máy mới, không gộp giá máy cũ."
       },
       "fit": {
         "novel": 5,
@@ -1584,17 +1584,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": null,
-        "max_vnd": null,
-        "current_or_from_vnd": null,
+        "min_vnd": 7190000,
+        "max_vnd": 7190000,
+        "current_or_from_vnd": 7190000,
         "condition": "new",
-        "availability": "out_of_stock_primary",
+        "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Máy Đọc Sách Việt - BOOX Go 7",
-        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
+        "source": "Thế Giới Di Động - BOOX Go 7 đen trắng",
+        "source_url": "https://www.thegioididong.com/may-doc-sach",
         "confidence": "high",
-        "note": "Trang danh mục đánh dấu BOOX Go 7 hết hàng."
+        "note": "Có listing mới 7.190.000đ tại Thế Giới Di Động; thay trạng thái hết hàng từ nguồn trước bằng listing đang bán. Không nhầm với Go Color 7 Gen II."
       },
       "fit": {
         "novel": 5,
@@ -1676,17 +1676,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 8390000,
+        "min_vnd": 7940000,
         "max_vnd": 8390000,
-        "current_or_from_vnd": 8390000,
+        "current_or_from_vnd": 7940000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Máy Đọc Sách Việt - BOOX Go Color 7 Gen II",
-        "source_url": "https://maydocsachviet.vn/may-doc-sach-boox/?filter_product_brand=214&filtering=1",
+        "source": "Thế Giới Di Động và Máy Đọc Sách Việt - BOOX Go Color 7 Gen II",
+        "source_url": "https://www.thegioididong.com/may-doc-sach",
         "confidence": "high",
-        "note": "Giá niêm yết 8.390.000đ."
+        "note": "Thế Giới Di Động hiển thị 7.940.000đ; Máy Đọc Sách Việt 8.390.000đ. Phân biệt rõ bản màn hình màu Gen II."
       },
       "fit": {
         "novel": 5,
@@ -2388,17 +2388,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 12390000,
+        "min_vnd": 11380000,
         "max_vnd": 12390000,
-        "current_or_from_vnd": 12390000,
+        "current_or_from_vnd": 11380000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "AKISHOP / Máy Đọc Sách Việt - BOOX Go 10.3 Gen II",
-        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "source": "Điện máy XANH và AKISHOP - BOOX Go 10.3 Gen II",
+        "source_url": "https://www.dienmayxanh.com/may-doc-sach",
         "confidence": "high",
-        "note": "Giá niêm yết 12.390.000đ."
+        "note": "Điện máy XANH hiển thị 11.380.000đ; AKISHOP 12.390.000đ. Giá trước voucher, đúng bản Gen II thường, không gồm bản Lumi."
       },
       "fit": {
         "novel": 4,
@@ -2481,17 +2481,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 14590000,
+        "min_vnd": 13420000,
         "max_vnd": 14590000,
-        "current_or_from_vnd": 14590000,
+        "current_or_from_vnd": 13420000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "AKISHOP / Máy Đọc Sách Việt - BOOX Note Air5 C",
-        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "source": "Thế Giới Di Động và AKISHOP - BOOX Note Air5 C",
+        "source_url": "https://www.thegioididong.com/may-doc-sach",
         "confidence": "high",
-        "note": "Giá niêm yết 14.590.000đ."
+        "note": "Thế Giới Di Động hiển thị 13.420.000đ; AKISHOP 14.590.000đ. Giá niêm yết trang bán trước voucher."
       },
       "fit": {
         "novel": 4,
@@ -3812,17 +3812,17 @@
       "weight_g": 240,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": null,
-        "max_vnd": null,
-        "current_or_from_vnd": null,
-        "condition": "new / like new",
-        "availability": "unknown",
+        "min_vnd": 8490000,
+        "max_vnd": 8490000,
+        "current_or_from_vnd": 8490000,
+        "condition": "new",
+        "availability": "listed",
         "last_checked": "2026-12-12",
-        "status": "needs_recheck",
-        "source": "Kindle Hà Nội / Akishop",
-        "source_url": "https://kindlehanoi.vn/san-pham/may-doc-sach-kobo-sage-man-hinh-cam-ung-e-ink-carta-1200-8-hd/",
-        "confidence": "low",
-        "note": "Chưa xác minh được listing còn bán và giá niêm yết hiện hành riêng cho đúng model/biến thể trong vòng rà soát 12/12/2026; không dùng giá cũ để lọc ngân sách."
+        "status": "observed",
+        "source": "AKISHOP - Kobo Sage 8 inch",
+        "source_url": "https://akishop.com.vn/may-doc-sach",
+        "confidence": "medium",
+        "note": "AKISHOP đang hiển thị Kobo Sage 8.490.000đ. Cần xác nhận tồn kho tại bước đặt hàng; không gộp với Libra hoặc Elipsa."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-kobo",
       "affiliate_url": "https://s.shopee.vn/1Alaxwxzl",
@@ -3902,17 +3902,17 @@
       "weight_g": 364,
       "budget_hint_vn": "7plus",
       "price_vn": {
-        "min_vnd": 13390000,
+        "min_vnd": 12380000,
         "max_vnd": 13390000,
-        "current_or_from_vnd": 13390000,
+        "current_or_from_vnd": 12380000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "AKISHOP / Máy Đọc Sách Việt - BOOX Go 10.3 Gen II Lumi",
-        "source_url": "https://akishop.com.vn/thuong-hieu/boox",
+        "source": "Thế Giới Di Động, AKISHOP và Máy Đọc Sách Việt - BOOX Go 10.3 Gen II Lumi",
+        "source_url": "https://www.thegioididong.com/may-doc-sach",
         "confidence": "high",
-        "note": "Giá niêm yết 13.390.000đ."
+        "note": "Thế Giới Di Động đang hiển thị 12.380.000đ; AKISHOP/Máy Đọc Sách Việt 13.390.000đ. Bản Lumi có đèn, tách khỏi Go 10.3 Gen II thường."
       },
       "wiki_url": "https://maydocsach.gitbook.io/guide/may-doc-sach-boox",
       "affiliate_url": "https://s.shopee.vn/4VdAuwTcqR",
@@ -5261,17 +5261,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 2790000,
+        "min_vnd": 2620000,
         "max_vnd": 2790000,
-        "current_or_from_vnd": 2790000,
+        "current_or_from_vnd": 2620000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "AKISHOP - BOOX Picco",
-        "source_url": "https://akishop.com.vn/san-pham/may-doc-sach-boox-picco",
+        "source": "Thế Giới Di Động và AKISHOP - BOOX Picco",
+        "source_url": "https://www.thegioididong.com/may-doc-sach",
         "confidence": "high",
-        "note": "Giá niêm yết 2.790.000đ tại nhà phân phối BOOX."
+        "note": "Thế Giới Di Động đang niêm yết 2.620.000đ; AKISHOP 2.790.000đ. Dùng khoảng giá giữa hai nhà bán, chưa trừ voucher."
       },
       "fit": {
         "novel": 4,
@@ -5361,10 +5361,10 @@
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Metalio Việt Nam - E-INK 4",
-        "source_url": "https://www.metalio.vn/products/metalio-eink-4/",
+        "source": "Máy Đọc Sách Tốt và Metalio Việt Nam - E-INK 4 3.97 inch",
+        "source_url": "https://maydocsachtot.com/danh-muc/may-doc-sach/may-doc-sach-metalio/",
         "confidence": "high",
-        "note": "Giá đặt trước chính thức 1.990.000đ gồm VAT; trang ghi đang nhận đặt trước."
+        "note": "Máy Đọc Sách Tốt ghi còn hàng 1.990.000đ; trang chính hãng Metalio cũng công bố giá đặt trước 1.990.000đ."
       },
       "fit": {
         "novel": 3,
@@ -5447,17 +5447,17 @@
       "jailbreak_fw_scope": "Not evaluated by Wizard; check model/firmware or current support documentation.",
       "budget_hint_vn": "2to4",
       "price_vn": {
-        "min_vnd": 2990000,
+        "min_vnd": 2890000,
         "max_vnd": 2990000,
-        "current_or_from_vnd": 2990000,
+        "current_or_from_vnd": 2890000,
         "condition": "new",
         "availability": "listed",
         "last_checked": "2026-12-12",
         "status": "observed",
-        "source": "Metalio Việt Nam - E-INK 4 Plus",
-        "source_url": "https://www.metalio.vn/products/metalio-eink-4-plus/",
+        "source": "Máy Đọc Sách Tốt và Metalio Việt Nam - E-INK 4 Plus",
+        "source_url": "https://maydocsachtot.com/danh-muc/may-doc-sach/may-doc-sach-metalio/",
         "confidence": "high",
-        "note": "Giá chính hãng 2.990.000đ gồm VAT; trang ghi đang nhận đặt trước."
+        "note": "Máy Đọc Sách Tốt đang ghi còn hàng 2.890.000đ; giá đặt trước trên website chính hãng Metalio là 2.990.000đ. Dùng giá nhà bán lẻ thấp hơn, không tính voucher."
       },
       "fit": {
         "novel": 4,
